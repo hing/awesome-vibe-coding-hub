@@ -39,7 +39,7 @@ Vibe Coding 指用自然语言描述需求，让 AI 模型直接写代码、运�
 
 ## Vibe Coding 成品（第一部分）
 
-99 个已上线、作者明确说明由 AI 编写代码的作品，按品类归类；持续追踪新作品的合集与导航站列在第二部分的最后。
+100 个已上线、作者明确说明由 AI 编写代码的作品，按品类归类；持续追踪新作品的合集与导航站列在第二部分的最后。
 
 ### Web 应用与 SaaS
 
@@ -136,6 +136,7 @@ Vibe Coding 指用自然语言描述需求，让 AI 模型直接写代码、运�
 - [Halcyon](https://halcyon.billpwchan.art) - 在热带环礁上步行、游泳、航行与飞行，从日出到发光夜晚。
 - [Emoji Sim](https://emojisim.com/) - 看 emoji 村民采集木、毛、肉，并放置建筑发展村庄。
 - [Hoardborn](https://hoardborn.com/) - 带程序化地下城、装备打造与随从角色的放置动作 RPG。
+- [Ink Side Down](https://arkai.win/games/ink-side-down/) - 在浏览器里玩的每日逻辑解谜游戏：滚动方块，让着墨的一面只印在标记的格子上。
 
 ### 开发者工具与实用工具
 
@@ -207,6 +208,7 @@ Vibe Coding 指用自然语言描述需求，让 AI 模型直接写代码、运�
 - [t3code](https://github.com/pingdotgg/t3code) - 用电脑或手机远程操控 Claude Code、Codex 等 Agent。
 - [CCPM](https://github.com/automazeio/ccpm) - 基于 GitHub Issues 与 Git worktree 的 Agent 项目管理方式。
 - [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) - 可接入 Cursor、Lovable、Windsurf、Roo 等工具的 AI 任务管理。
+- [HAPI](https://github.com/tiann/hapi) - 在本机运行 Claude Code、Codex 等编码 Agent 的自托管 hub，可通过 iOS、Android 原生应用、网页/PWA 或 Telegram 远程控制。
 
 ### 规范、上下文与标准
 

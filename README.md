@@ -39,7 +39,7 @@ Every entry was verified against its source repository or website at the time of
 
 ## Vibe-Coded Projects (Part 1)
 
-99 shipped products whose authors state AI wrote the code. Grouped by what they are; galleries and directories that track new ones are listed at the end of Part 2.
+100 shipped products whose authors state AI wrote the code. Grouped by what they are; galleries and directories that track new ones are listed at the end of Part 2.
 
 ### Web apps and SaaS
 
@@ -136,6 +136,7 @@ Every entry was verified against its source repository or website at the time of
 - [Halcyon](https://halcyon.billpwchan.art) - Walk, swim, sail and fly around a tropical atoll from sunrise to bioluminescent night.
 - [Emoji Sim](https://emojisim.com/) - Watch emoji villagers gather wood, wool and meat and place buildings to grow a village.
 - [Hoardborn](https://hoardborn.com/) - Idle action RPG with procedural dungeons, loot crafting and helper characters.
+- [Ink Side Down](https://arkai.win/games/ink-side-down/) - Daily browser logic puzzle where you roll a cube so its inked side prints only the marked squares.
 
 ### Developer tools and utilities
 
@@ -207,6 +208,7 @@ Inputs for the practice: what you use before, during and after vibe coding, plus
 - [t3code](https://github.com/pingdotgg/t3code) - Controls Claude Code, Codex and other agents from any computer or phone.
 - [CCPM](https://github.com/automazeio/ccpm) - Project management for agents using GitHub Issues and Git worktrees for parallel execution.
 - [Claude Task Master](https://github.com/eyaltoledano/claude-task-master) - AI task management that drops into Cursor, Lovable, Windsurf, Roo and others.
+- [HAPI](https://github.com/tiann/hapi) - Self-hosted hub for running Claude Code, Codex and other coding agents locally, with remote control from native iOS and Android apps, web/PWA and Telegram.
 
 ### Specs, context and standards
 
